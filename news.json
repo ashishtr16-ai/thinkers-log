@@ -674,5 +674,43 @@
     "question": "Each control prompts a workaround, which prompts a tighter control: Meadows calls this policy resistance, so where is the real leverage point in chip controls, and is it in the rules or in the goals of the actors?"
    }
   ]
+ },
+ "2026-11-30": {
+  "date": "2026-11-30",
+  "lens": "Thinking in Systems (Meadows): look for the balancing and reinforcing feedback loops, and the delays between action and result, behind each headline.",
+  "items": [
+   {
+    "title": "OPEC+ punts its 2027 quotas to June",
+    "source": "FINCHANNEL (citing Reuters)",
+    "url": "https://finchannel.com/opec-leaves-2027-quotas-unpublished-as-capacity-talks-continue/143342/world-2/2026/11/",
+    "domain": "Energy",
+    "why": "OPEC+ ended its 29 November meeting without publishing 2027 output quotas, keeping current targets for the first quarter and pushing the real decision to June after Iraq and Kazakhstan disputed the group's first capacity review. For India, which imports most of its crude, a cartel that cannot agree on restraint while a 2027 surplus is forecast points to softer oil prices but also more volatility.",
+    "question": "A cartel is meant to be a balancing loop that cuts supply when prices fall; what happens to that loop when each member's incentive is to cheat, and how long is the delay before prices reveal it?"
+   },
+   {
+    "title": "India's Q2 GDP print lands today",
+    "source": "Business Standard",
+    "url": "https://www.business-standard.com/economy/news/gdp-q2fy27-due-today-institutions-project-growth-in-the-range-of-7-5-8-126113000283_1.html",
+    "domain": "Economy",
+    "why": "MoSPI releases July to September 2026 GDP data this evening, with most forecasters expecting 7.5 to 8% growth against the RBI's 7.2% forecast and 7.8% in the previous quarter. The number will shape the RBI's next rate call and the debate over whether India's momentum is easing in the second half of the year.",
+    "question": "GDP is a flow, but capacity, skills and infrastructure are stocks; which stocks is India actually building that will keep this growth going, and which are being drawn down?"
+   },
+   {
+    "title": "Spain swings right; Vox nears power",
+    "source": "LBC",
+    "url": "https://www.lbc.co.uk/article/spain-election-right-sanchez-vox-party-5HjdnhY_2/",
+    "domain": "Geopolitics",
+    "why": "Pedro Sanchez conceded Spain's snap election after the conservative People's Party won about 134 seats and the far-right Vox about 53, enough together for a majority, in a vote dominated by anger over housing costs. A PP-Vox government would put the far right in Spanish government for the first time since Franco and tilt one more big EU economy toward Washington's current line.",
+    "question": "Housing shortages push up rents, anger shifts votes, and new governments promise fixes that take years to build; where is the delay in this loop, and why does it keep rewarding whoever is in opposition?"
+   },
+   {
+    "title": "FII buying streak lifts Sensex",
+    "source": "ETV Bharat",
+    "url": "https://www.etvbharat.com/en/business/stock-market-news-on-november-30-bse-sensex-nifty-top-stocks-crude-oil-prices-fii-buying-enn26113001103",
+    "domain": "Markets",
+    "why": "The Sensex rose about 724 points in early trade to above 84,000 as foreign investors extended their buying streak to a 13th straight session, helped by a strong global chip-stock rally on Friday. Sustained foreign inflows support the rupee and valuations, but they also tie Indian markets more tightly to global risk mood.",
+    "question": "Rising prices attract more foreign money, which pushes prices higher still; what would break this reinforcing loop, and what balancing force is building quietly underneath it?"
+   }
+  ]
  }
 }
