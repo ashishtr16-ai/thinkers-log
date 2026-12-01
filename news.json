@@ -712,5 +712,43 @@
     "question": "Rising prices attract more foreign money, which pushes prices higher still; what would break this reinforcing loop, and what balancing force is building quietly underneath it?"
    }
   ]
+ },
+ "2026-12-01": {
+  "date": "2026-12-01",
+  "lens": "Thinking in Systems (Meadows): look for the feedback loops and delays that make a system overshoot, and ask where a delay is helping or hurting.",
+  "items": [
+   {
+    "title": "Anthropic puts a 14-day brake on AI improving AI",
+    "source": "Reuters (via CTV News)",
+    "url": "https://www.ctvnews.ca/business/article/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself/",
+    "domain": "Technology",
+    "why": "Anthropic will wait 14 days before letting its most advanced models help build their successors, and has pushed its next model's pre-training to January; Amodei wants an industry-wide 60 to 90 day wait. It is the first time a frontier lab has deliberately slowed the loop in which AI speeds up its own development.",
+    "question": "Recursive self-improvement is a reinforcing loop; Meadows says such loops are tamed by adding a balancing loop or a delay. Can one company's delay work if rivals keep their loops running at full speed?"
+   },
+   {
+    "title": "Oil drops about 20% in November as OPEC+ defers 2027 quotas",
+    "source": "FXEmpire",
+    "url": "https://www.fxempire.com/forecasts/article/crude-oil-prices-face-20-monthly-loss-as-supply-concerns-grow-1648509",
+    "domain": "Energy",
+    "why": "Brent and WTI were set for roughly a 20% monthly fall, the first since June, as Gulf exports recovered, US output hit a record and the IEA saw a surplus returning; OPEC+ put off 2027 output targets until mid-2027. Cheaper crude eases India's import bill and inflation, but the Hormuz risk premium has not gone away.",
+    "question": "High prices in October pulled in more supply that only arrived weeks later. Is this a classic oscillation caused by a delayed balancing loop, and where does the price overshoot next?"
+   },
+   {
+    "title": "India's economy grows 7.9% in July-September",
+    "source": "DD News (MoSPI release)",
+    "url": "https://ddnews.gov.in/en/indias-gdp-grows-7-9-in-july-september-quarter-beats-estimates-pm-modi-calls-country-a-global-bright-spot/",
+    "domain": "Economy",
+    "why": "Real GDP grew 7.9% in Q2 FY27, led by manufacturing (9.3%) and construction (9.8%), while agriculture slowed to 2.1% and nominal growth was 12.5%. Fast headline growth alongside a sluggish farm sector, which employs the largest share of workers, raises questions about how widely the gains are shared.",
+    "question": "GDP is a flow; jobs, skills and farm incomes are stocks that change slowly. Which stock must grow for this flow to stay high, and what delay separates factory output from rural incomes?"
+   },
+   {
+    "title": "Estonia shuts its land border with Russia for six months",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift",
+    "domain": "Geopolitics",
+    "why": "After a foiled arson attack on a drone factory near Tallinn, Estonia closed all road and pedestrian crossings with Russia for at least six months, leaving only rail freight. It shows Europe's frontline states hardening borders as Russia-NATO tension rises, with costs for divided families in Russian-speaking Narva.",
+    "question": "Each side's security move is read by the other as a threat, prompting another move. Is this an 'escalation' archetype, and what would it take to break the loop rather than feed it?"
+   }
+  ]
  }
 }
