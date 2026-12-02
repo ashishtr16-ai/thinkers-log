@@ -750,5 +750,43 @@
     "question": "Each side's security move is read by the other as a threat, prompting another move. Is this an 'escalation' archetype, and what would it take to break the loop rather than feed it?"
    }
   ]
+ },
+ "2026-12-02": {
+  "date": "2026-12-02",
+  "lens": "Thinking in Systems (Meadows): look past today's number to the stocks, flows and feedback loops that produce it, and ask where the delays are.",
+  "items": [
+   {
+    "title": "India's economy grows 7.9% in July–September",
+    "source": "DD News (MoSPI/PIB release)",
+    "url": "https://ddnews.gov.in/en/indias-gdp-grows-7-9-in-july-september-quarter-beats-estimates-pm-modi-calls-country-a-global-bright-spot/",
+    "domain": "Economy",
+    "why": "Official data show real GDP grew 7.9% in Q2 FY27, led by manufacturing (9.3%), construction (9.8%) and investment (10.4%), while farming grew only about 2% and mining shrank. Fast headline growth sitting on a weak farm base matters because rural incomes drive a large share of India's consumption.",
+    "question": "Investment is a flow that builds the stock of productive capacity, while weak farm output drains the rural income stock; what delays separate today's capex boom from the consumption it needs to sustain itself?"
+   },
+   {
+    "title": "Lok Sabha passes bills to expand Parliament to 850 seats",
+    "source": "The News Minute",
+    "url": "https://www.thenewsminute.com/news/delimitation-bills-clear-lok-sabha-hurdle-head-to-rajya-sabha",
+    "domain": "Society",
+    "why": "The Lok Sabha passed the delimitation package 363–166 on 1 December; it would raise its strength to 850 seats, give every state a 50% increase, freeze state shares until 2051 and open the way for 33% women's reservation, with the Rajya Sabha taking it up today. It reshapes the balance between north and south and must still clear the upper house and half the state legislatures.",
+    "question": "Freezing each state's seat share until 2051 adds a 25-year delay to the feedback between population and representation; what behaviour does a system show when its correcting signal is switched off for that long?"
+   },
+   {
+    "title": "Hormuz attacks lift oil despite a supply glut",
+    "source": "Reuters (via Yahoo Finance)",
+    "url": "https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html",
+    "domain": "Energy",
+    "why": "Brent edged up to about $90.66 as tankers hit mines near the Strait of Hormuz and Houthi attacks on Saudi energy sites rose, even though supply is plentiful and Saudi Arabia is expected to cut prices for Asia. India imports most of its crude, so a lasting risk premium feeds straight into its import bill, inflation and rupee.",
+    "question": "Global inventories are a buffer stock that should damp price shocks; why does risk around a single chokepoint keep overriding that buffer, and which balancing loop would have to strengthen for prices to calm?"
+   },
+   {
+    "title": "AWS pitches cheaper, safer AI agents at re:Invent",
+    "source": "iTWire",
+    "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-matt-garmans-keynote-takes-on-trust-cost-and-security-to-get-ai-agents-out-of-the-pilot-phase",
+    "domain": "Technology",
+    "why": "Amazon launched an open-weight model (Ergo), new Trainium chips and tools to cap agent spending and enforce rules outside the agent, with OpenAI's Sam Altman on stage to deepen their partnership. Cloud giants are now competing on getting businesses past AI pilots, which shapes how Indian IT firms and engineering teams adopt agents.",
+    "question": "Spending caps and external rule-checkers are balancing loops bolted onto a reinforcing loop of agent adoption; is that the right leverage point, or would changing the goal that agents are measured on matter more?"
+   }
+  ]
  }
 }
