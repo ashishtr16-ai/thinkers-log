@@ -788,5 +788,43 @@
     "question": "Spending caps and external rule-checkers are balancing loops bolted onto a reinforcing loop of agent adoption; is that the right leverage point, or would changing the goal that agents are measured on matter more?"
    }
   ]
+ },
+ "2026-12-03": {
+  "date": "2026-12-03",
+  "lens": "Thinking in Systems (Meadows): look past today's event to the stocks, flows and delayed feedback loops that keep producing it.",
+  "items": [
+   {
+    "title": "Mines in Hormuz push Brent back toward $95",
+    "source": "Reuters (via Arab News)",
+    "url": "https://www.arabnews.com/energy/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-3014855",
+    "domain": "Energy",
+    "why": "Oil jumped more than $4 a barrel and kept climbing after Iran's Revolutionary Guards said three tankers hit naval mines leaving the Strait of Hormuz, with Brent near $95. For India, which imports most of its crude, a chokepoint risk premium feeds straight into the import bill, the rupee and fuel inflation.",
+    "question": "Meadows says buffers (stocks) are what let a system absorb shocks: how big are India's strategic reserves and supplier options as a buffer against a Hormuz flow disruption, and how long is the delay before a price spike reaches the Indian pump?"
+   },
+   {
+    "title": "India-US close another trade round under a 25% tariff threat",
+    "source": "Business Standard",
+    "url": "https://www.business-standard.com/economy/news/india-us-conclude-fresh-round-of-trade-talks-amid-mounting-tariff-pressure-126120200908_1.html",
+    "domain": "Geopolitics",
+    "why": "A US negotiating team wrapped up talks in New Delhi on the first tranche of a bilateral trade deal, days after the USTR proposed Section 301 tariffs of up to 25% on Indian goods, cut to 17% if a deal is signed. India rejects the US charge of structural excess capacity, and the final duty will only be set after hearings end in late January.",
+    "question": "A tariff that shrinks if you sign is a balancing loop designed to pull India toward a goal set in Washington: what goal is India's own balancing loop pursuing, and what happens when two loops pull one stock in opposite directions?"
+   },
+   {
+    "title": "India's services PMI hits a five-month high as exports recover",
+    "source": "Business Standard",
+    "url": "https://www.business-standard.com/economy/news/india-services-pmi-november-2026-business-activity-new-orders-exports-126120300242_1.html",
+    "domain": "Economy",
+    "why": "The HSBC services PMI rose to 56.0 in November, with new orders growing at the fastest pace since June and export orders recovering from a 44-month low, while input-cost inflation stayed near a six-year low. But services hiring stalled, ending a ten-month run of job creation.",
+    "question": "Output is rising but employment is flat: is hiring simply a delayed response to orders (a stock that lags its inflow), or has the link between growth and jobs in Indian services weakened?"
+   },
+   {
+    "title": "Washington tightens the net on Nvidia's China chip leakage",
+    "source": "Reuters (via Investing.com)",
+    "url": "https://investing.com/news/stock-market-news/explainernvidia-faces-new-congressional-push-to-curb-chinas-access-to-ai-chips-5060215",
+    "domain": "Technology",
+    "why": "Lawmakers from both US parties are pushing bills for chip location tracking, curbs on overseas compute rental and pressure on allies, and Nvidia now says it will require some foreign cloud providers to use anti-smuggling tracking. Tighter, traceable export rules will shape which AI chips and cloud capacity reach Indian firms and data centres, and on what conditions.",
+    "question": "Every export rule has so far been met by rerouting through third countries: what does Meadows' 'policy resistance' archetype predict about chip controls, and does tracking change the system's structure or just add another rule to route around?"
+   }
+  ]
  }
 }
