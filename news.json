@@ -826,5 +826,43 @@
     "question": "Every export rule has so far been met by rerouting through third countries: what does Meadows' 'policy resistance' archetype predict about chip controls, and does tracking change the system's structure or just add another rule to route around?"
    }
   ]
+ },
+ "2026-12-04": {
+  "date": "2026-12-04",
+  "lens": "Thinking in Systems (Meadows): look for the balancing feedback loops and the delays between a shock, the response to it, and the result, because today's oil, inflation and interest-rate stories are one connected system.",
+  "items": [
+   {
+    "title": "RBI raises repo rate by 50 bps to 6% as inflation breaks 6%",
+    "source": "Business Standard",
+    "url": "https://www.business-standard.com/economy/news/repo-rate-inflation-and-gdp-projections-key-takeaways-from-rbi-mpc-meet-126120400291_1.html",
+    "domain": "Economy",
+    "why": "With October CPI inflation at 6.1%, above the RBI's tolerance band for the first time in two years, the MPC raised the repo rate to 6% and lifted its FY27 inflation forecast to 5.3%, while also raising its growth forecast to 7.5%. It is a reversal from last year's rate-cutting cycle, and it will raise loan EMIs and borrowing costs just as crude prices, El Nino and low reservoirs threaten prices further.",
+    "question": "Monetary policy works through a balancing loop with long delays: if a rate hike takes 12 to 18 months to cool prices, what risks does the RBI run of overshooting, as in Meadows' example of the shower that runs too hot, then too cold?"
+   },
+   {
+    "title": "Iran says more tankers hit mines in Hormuz despite US blockade",
+    "source": "CBS News",
+    "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+    "domain": "Geopolitics",
+    "why": "Nine months into the US-Iran war, Iran claims several tankers have struck mines, an LNG carrier was hit by a projectile, and Houthi missile debris struck central Riyadh for the first time, while the US says its blockade has turned back 163 vessels. Most of India's oil and much of its LNG pass through this strait, so the conflict sets fuel prices, inflation and the safety of Gulf trade routes for India.",
+    "question": "Blockade and mining are a classic escalation loop in which each side reacts to the other's last move; what would it take to break this reinforcing loop, and who controls that leverage point?"
+   },
+   {
+    "title": "Brent heads for weekly fall as US supply offsets Hormuz risk",
+    "source": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
+    "domain": "Energy",
+    "why": "Brent slipped to about $92 a barrel and is set for a weekly loss of over 3%, as rising US stocks and the IEA's finding that supply now outpaces demand offset Hormuz flows still at roughly half their pre-war level. For India, crude has already eased from the $120+ peak earlier in the war, but whether it keeps falling decides how much more the RBI will have to tighten.",
+    "question": "Global oil inventories are a stock with inflows (production) and outflows (demand); how did high prices change both flows with a delay, and why does that delay make prices swing past the level where supply and demand balance?"
+   },
+   {
+    "title": "Nvidia's Huang grilled by Senate over chip smuggling to China",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways",
+    "domain": "Technology",
+    "why": "In more than three hours before the Senate Banking Committee, Jensen Huang faced bipartisan questions on export-control compliance and chip smuggling to China, with Nvidia shares more than $1 trillion below their peak. Tighter US controls on AI chips would shape who can build AI at scale, including India's own compute and semiconductor plans.",
+    "question": "Export controls are meant to be a balancing loop that slows China's AI progress, but profit and smuggling create counter-loops; where in this system do the incentives sit, and which rule change would shift behaviour most?"
+   }
+  ]
  }
 }
