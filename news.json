@@ -864,5 +864,43 @@
     "question": "Export controls are meant to be a balancing loop that slows China's AI progress, but profit and smuggling create counter-loops; where in this system do the incentives sit, and which rule change would shift behaviour most?"
    }
   ]
+ },
+ "2026-12-05": {
+  "date": "2026-12-05",
+  "lens": "Thinking in Systems (Meadows): look for the feedback loops and delays behind each story, since the structure of a system, not any single event, keeps producing its behaviour.",
+  "items": [
+   {
+    "title": "RBI hikes repo rate 50 bps to 6% as inflation breaches band",
+    "source": "Business Standard",
+    "url": "https://www.business-standard.com/amp/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126120400168_1.html",
+    "domain": "Economy",
+    "why": "The RBI raised its policy rate by half a point to 6% on 4 December, citing retail inflation above the 6% upper limit, core inflation creeping up to 4.5%, and risks from El Nino and fast credit growth. Borrowing costs for homes, firms and government will rise even as the RBI still projects 7.5% growth this fiscal year.",
+    "question": "Monetary policy is a balancing loop that acts on inflation only after a long delay: how might the lag between today's hike and its effect on prices tempt the RBI to overshoot, as in Meadows' shower-temperature example?"
+   },
+   {
+    "title": "OpenAI revenue stall triggers global AI stock selloff",
+    "source": "Business Standard (Bloomberg)",
+    "url": "https://business-standard.com/amp/world-news/openai-misses-revenue-target-triggering-global-ai-stock-selloff-report-126120400952_1.html",
+    "domain": "Technology",
+    "why": "A report that OpenAI's annualised revenue stalled around $50 billion, about 20% short of its internal target, sent SoftBank, Samsung, SK Hynix and Nasdaq futures sharply lower. It tests whether AI revenues can keep up with the hundreds of billions being spent on chips and data centres, a question that also shapes Indian IT and data-centre bets.",
+    "question": "AI investment runs on a reinforcing loop (spending lifts valuations, which fund more spending): what stock, such as actual customer revenue, limits that loop, and what happens when the loop runs ahead of it?"
+   },
+   {
+    "title": "OPEC+ postpones 2027 output decisions amid Iran war",
+    "source": "Investing.com",
+    "url": "https://au.investing.com/news/commodities-news/opec-delays-2027-output-and-capacity-decisions-until-midyear-amid-iran-war-4799890",
+    "domain": "Energy",
+    "why": "OPEC+ deferred its decisions on 2027 quotas and member capacity until mid-2027, as the US-Iran war disrupts Gulf crude flows while analysts still forecast a large supply surplus next year. For India, which imports most of its oil, the cartel's indecision leaves prices hostage to war news rather than policy.",
+    "question": "OPEC+ is trying to manage a stock (oil inventories) with quotas set months in advance: how do its decision delays, and members like the UAE exiting, weaken the cartel's balancing loop on price?"
+   },
+   {
+    "title": "Ganga water treaty nears expiry with no renewal talks",
+    "source": "ETV Bharat",
+    "url": "https://www.etvbharat.com/en/international/water-to-be-next-area-of-tension-between-bangladesh-and-india-as-ganga-water-treaty-renewal-nears-enn26120406445",
+    "domain": "Geopolitics",
+    "why": "The 1996 India-Bangladesh treaty on sharing Ganga water at Farakka expires on 12 December, and Delhi has not yet responded to Dhaka's request for renewal talks before the dry season. West Bengal, Bihar and Bangladesh each want different terms, making water a new flashpoint in already strained ties.",
+    "question": "The river is a shared stock that refills by season: which actors are drawing on it, and how could the treaty lapse create a 'tragedy of the commons' trap that Meadows says needs a clear feedback rule to escape?"
+   }
+  ]
  }
 }
