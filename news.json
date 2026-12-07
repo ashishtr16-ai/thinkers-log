@@ -902,5 +902,43 @@
     "question": "The river is a shared stock that refills by season: which actors are drawing on it, and how could the treaty lapse create a 'tragedy of the commons' trap that Meadows says needs a clear feedback rule to escape?"
    }
   ]
+ },
+ "2026-12-07": {
+  "date": "2026-12-07",
+  "lens": "Last day of Thinking in Systems (Meadows): look past each event to the stocks, flows, feedback loops and delays that keep producing it.",
+  "items": [
+   {
+    "title": "Hormuz attacks become a daily pattern",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
+    "domain": "Geopolitics",
+    "why": "Iran is stepping up mine and drone strikes on tankers to make the US blockade too costly to sustain, with the IMO counting over 150 vessel incidents in nine months and weekly Strait crossings falling about 18% in late November. The Gulf route carries a large share of India's crude and LNG imports, so a slow-grinding conflict keeps freight, insurance and fuel costs high for India.",
+    "question": "Blockade and counter-attack form a reinforcing escalation loop: what balancing loop (costs, diplomacy, oil revenue running out) could break it, and how long is the delay before it bites?"
+   },
+   {
+    "title": "RBI hikes repo rate 50 bps to 6%",
+    "source": "Business Today",
+    "url": "https://www.businesstoday.in/markets/stocks/story/sensex-nifty-climb-after-rbis-50-bps-rate-hike-what-explains-the-market-gains-571201-2026-12-04",
+    "domain": "Economy",
+    "why": "The RBI raised the repo rate to 6% after a 25 bps hike in October, as retail inflation crossed the 6% upper limit, while lifting its FY27 growth forecast to 7.5%. Markets rose because the move was largely priced in, but borrowing costs for homes, cars and businesses will climb in the months ahead.",
+    "question": "Monetary policy acts through long delays: if inflation is driven by an oil-price shock outside the RBI's loop, is the RBI at risk of overshooting by reacting to today's reading rather than the stock of inflation already in the pipeline?"
+   },
+   {
+    "title": "Nvidia admits its chips are being smuggled into China",
+    "source": "Euronews",
+    "url": "https://euronews.com/2026/12/04/are-nvidias-ai-chips-still-reaching-china-what-jensen-huangs-admission-shows",
+    "domain": "Technology",
+    "why": "Testifying to the US Senate, Jensen Huang said computers containing Nvidia chips are being smuggled into China through a complex resale chain, even as Chinese labs like DeepSeek and Moonshot keep closing the gap. It shows the limits of export controls and shapes how the US will treat AI-chip access for countries like India.",
+    "question": "Export controls are a balancing loop meant to cap China's AI capacity: where are the leaks (resellers, remote rentals) that let the flow continue, and does tighter control strengthen China's reinforcing loop of building its own chips?"
+   },
+   {
+    "title": "Oil slides toward $90 despite Gulf war",
+    "source": "OilPrice.com",
+    "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html",
+    "domain": "Energy",
+    "why": "Brent fell to about $90 a barrel, a weekly drop of roughly $5, as US inventories and record output rose and Chinese demand weakened, outweighing daily tanker attacks in Hormuz. For India, softer crude eases the import bill and inflation pressure the RBI is fighting, but the price remains hostage to any strike on Gulf oil terminals.",
+    "question": "Inventories are a stock that buffers flows: how do rising US stockpiles dampen the price shock from Hormuz, and what would happen to the system if that buffer were drawn down?"
+   }
+  ]
  }
 }
