@@ -940,5 +940,43 @@
     "question": "Inventories are a stock that buffers flows: how do rising US stockpiles dampen the price shock from Hormuz, and what would happen to the system if that buffer were drawn down?"
    }
   ]
+ },
+ "2026-12-08": {
+  "date": "2026-12-08",
+  "lens": "Thinking, Fast and Slow (Kahneman): before trusting a confident forecast, ask what System 1 shortcut, such as anchoring or the planning fallacy, might be producing it.",
+  "items": [
+   {
+    "title": "RBI hikes repo rate 50 bps to 6% as inflation breaks the band",
+    "source": "Moneylife",
+    "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html",
+    "domain": "Economy",
+    "why": "The RBI raised the repo rate by a bigger-than-expected 50 basis points to 6% after October CPI inflation hit 6.1%, above its tolerance band for the first time in two years, while lifting its FY27 growth forecast to 7.5%. Costlier loans for homes, cars and businesses now collide with an official story of strong growth, and the Governor says the length of the tightening cycle is unknown.",
+    "question": "The RBI forecasts 5.3% inflation and 7.5% growth for FY27; how much of that confidence could be anchoring on last quarter's 7.9% growth, and what would an outside-view base rate for hiking cycles suggest instead?"
+   },
+   {
+    "title": "Eight nations to meet in Berlin on ending the US-Iran war",
+    "source": "Hurriyet Daily News",
+    "url": "https://www.hurriyetdailynews.com/turkiye-seven-other-countries-to-hold-iran-talks-in-berlin-230268",
+    "domain": "Geopolitics",
+    "why": "Foreign ministers from Turkey, Egypt, Pakistan, Saudi Arabia, Germany, the UK, France and Italy will meet in Berlin on 18 December to push for an end to the war, as Pakistan separately offers to host US-Iran talks. Any settlement that reopens the Strait of Hormuz matters directly for India's oil import bill, shipping costs and inflation.",
+    "question": "Both Washington and Tehran sound sure they can outlast the other; which is the likelier trap here, overconfidence or sunk-cost thinking after ten months of war, and how would you test for it?"
+   },
+   {
+    "title": "Nvidia, OpenAI and Microsoft form a group to share AI agent data",
+    "source": "The Next Web (reporting Bloomberg)",
+    "url": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg",
+    "domain": "Technology",
+    "why": "Nvidia, Microsoft, OpenAI and Notion are forming a consortium so that agents from different companies can pass data such as skills, memories and plugins to one another, and have invited others to join. Notion says its agents already produce more data than its human users, which suggests standards for agent-to-agent work will shape enterprise software, including at engineering firms like Cummins.",
+    "question": "Notion's milestone is a vivid single data point; is the expectation that agents will soon dominate enterprise data a case of judging by what is easy to recall (availability) rather than by base rates of adoption?"
+   },
+   {
+    "title": "Brent slips below $90 as a supply glut outweighs Hormuz attacks",
+    "source": "The Nation (citing Reuters)",
+    "url": "https://www.nationthailand.com/news/world/40074378",
+    "domain": "Energy",
+    "why": "Brent settled at $89.89 on 7 December, its third straight daily fall, as the IEA expects supply to exceed demand this quarter and Saudi Aramco offers Asian buyers its deepest discount on record, even as tankers keep getting hit near Hormuz. Cheaper crude eases pressure on India's rupee and inflation just as the RBI has tightened.",
+    "question": "Markets fell despite fresh tanker attacks; is this traders correctly weighting slow-moving supply data, or System 1 tuning out a risk that has become familiar after months of headlines?"
+   }
+  ]
  }
 }
