@@ -978,5 +978,43 @@
     "question": "Markets fell despite fresh tanker attacks; is this traders correctly weighting slow-moving supply data, or System 1 tuning out a risk that has become familiar after months of headlines?"
    }
   ]
+ },
+ "2026-12-09": {
+  "date": "2026-12-09",
+  "lens": "Thinking, Fast and Slow (Kahneman): What You See Is All There Is. System 1 builds a confident story from whatever evidence is in front of it and ignores what is missing, so for each story ask what you are not being shown.",
+  "items": [
+   {
+    "title": "India's envoy '99% confident' of Canada trade deal during Modi visit",
+    "source": "DD India",
+    "url": "https://ddindia.co.in/2026/12/99-confident-india-canada-trade-deal-to-be-finalised-during-pm-modis-visit-high-commissioner-dinesh-patnaik/",
+    "domain": "Economy",
+    "why": "India's High Commissioner says the India-Canada CEPA should be sealed during Modi's 11-12 December trip, his first bilateral visit since 2015, with Canadian investment pledges, pulse quotas and uranium on the table. A deal would complete the reset after the 2023 diplomatic rupture and give India another rich-country trade anchor alongside EFTA and the UK.",
+    "question": "'99% confident' is a strong claim about a negotiation still running in Ottawa: is this the planning fallacy (the inside view of one optimistic team), and what does the outside view, the base rate of Indian trade deals that slipped past announced dates, suggest?"
+   },
+   {
+    "title": "NATO chief warns AI may break encryption sooner than expected",
+    "source": "International Business Times",
+    "url": "https://www.ibtimes.com/nato-ai-threatens-military-encryption-3810604",
+    "domain": "Technology",
+    "why": "Mark Rutte said AI advances could compromise the encryption guarding NATO communications well before quantum computers arrive, following an NSA call last week to speed up the move to new cryptography. Banks, governments and India's digital public infrastructure all rely on the same mathematics, so the timeline for upgrading encryption may be moving faster than planned.",
+    "question": "Independent cryptographers say current encryption is still intact, yet boards are worried: is this an availability cascade, where a vivid and widely repeated warning feels more probable than the evidence shows, and what would a slow, System 2 risk estimate look like?"
+   },
+   {
+    "title": "Oil slips as Aramco cuts Asian prices to a two-decade low",
+    "source": "Khaleej Times",
+    "url": "https://www.khaleejtimes.com/business/oil-slips-in-choppy-session-on-mixed-supply-outlook",
+    "domain": "Energy",
+    "why": "Brent fell to about $91 even as tankers were attacked near Hormuz, because surplus signals (IEA forecasts, OPEC+ holding output, Saudi Aramco's deepest discount for Asia since at least 2003) outweighed war risk. For India, which imports most of its crude, cheaper Asian supply eases the import bill and inflation, but the Hormuz risk has not gone away.",
+    "question": "Traders seem to have moved from fearing every tanker attack to shrugging them off: is that sound updating, or is the market anchoring on recent calm and neglecting a low-probability, high-impact blockade?"
+   },
+   {
+    "title": "European arms makers outgrow US rivals as Europe rearms",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/7/european-arms-firms-grow-faster-than-us-peers-amid-trumps-ukraine-shift",
+    "domain": "Geopolitics",
+    "why": "SIPRI's top-100 survey shows European arms firms grew about 13% in 2025, nearly four times their US peers, as Europe stepped in where Washington cut Ukraine aid. A more self-reliant European defence industry changes who India can buy from and partner with as it tries to diversify away from Russian equipment.",
+    "question": "Revenue growth is easy to see, while gaps in intelligence, command and doctrine are not: is 'Europe is rearming' a case of substituting an easy question (are sales rising?) for a hard one (is Europe more capable of fighting?)"
+   }
+  ]
  }
 }
