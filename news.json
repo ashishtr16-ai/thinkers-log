@@ -1016,5 +1016,43 @@
     "question": "Revenue growth is easy to see, while gaps in intelligence, command and doctrine are not: is 'Europe is rearming' a case of substituting an easy question (are sales rising?) for a hard one (is Europe more capable of fighting?)"
    }
   ]
+ },
+ "2026-12-10": {
+  "date": "2026-12-10",
+  "lens": "Thinking, Fast and Slow (Kahneman): WYSIATI, 'what you see is all there is'. Each confident story today is built from the facts in view, so ask what is missing before you accept it.",
+  "items": [
+   {
+    "title": "Fed hikes again to 4–4.25% and signals more in 2027; Indian IT stocks slip",
+    "source": "The Week",
+    "url": "https://www.theweek.in/news/biz-tech/2026/12/10/indian-shares-fall-fed-rate-hike.html",
+    "domain": "Markets",
+    "why": "The US Federal Reserve voted 12-0 to raise its policy rate a quarter point, its second hike this year, and its officials project at least half a point more in 2027. In India the Sensex and Nifty gave up early gains as IT stocks fell almost 2%, while foreign buying and a firmer rupee softened the blow, a reminder that US rates still set the price of capital for emerging markets.",
+    "question": "Kahneman's planning fallacy says forecasters take the 'inside view' and ignore base rates. Looking back, how often have the Fed's own projections a year ahead matched what actually happened, and how much weight should Indian investors give to 'two more hikes in 2027'?"
+   },
+   {
+    "title": "Anthropic bars Claude from developing attacks on widely used encryption",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "domain": "Technology",
+    "why": "Anthropic changed its usage policy so that no customer, including vetted security researchers, may use Claude to find new ways of breaking standard or post-quantum cryptography. The move follows a joint Anthropic–OpenAI warning that frontier models had turned up weaknesses in cryptography, and it raises the question of who governs dual-use AI capability when the security of banking, payments and India's digital public infrastructure depends on that cryptography.",
+    "question": "The availability heuristic makes vivid, recent alarms feel more probable than they are. Separate what is actually known (a specific weakness found and reproduced) from what is feared, and ask what evidence would tell you whether this restriction is proportionate or a reaction to how vivid the risk feels."
+   },
+   {
+    "title": "Ukraine, US and Europe align positions for next round of Russia peace talks",
+    "source": "Al Jazeera",
+    "url": "https://aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+    "domain": "Geopolitics",
+    "why": "Kyiv's chief negotiator said Ukraine, the US, European states and NATO agreed shared positions on security guarantees and post-war reconstruction, but US envoy Kushner warned that significant obstacles remain and Rubio publicly rebuked Zelenskyy. Russia, meanwhile, offered a legally binding pledge not to attack NATO in exchange for limits on NATO activity, and the outcome will shape energy prices, sanctions and India's balancing act between Moscow and the West.",
+    "question": "Kahneman shows that the first number or demand on the table anchors everything after it. Which party's opening position, such as Moscow's call for binding limits on NATO in Eastern Europe, is acting as the anchor here, and how could the others adjust away from it?"
+   },
+   {
+    "title": "Two BJP chief ministers question the uniform 50% seat expansion",
+    "source": "Moneycontrol",
+    "url": "https://www.moneycontrol.com/news/india/delimitation-row-why-2-bjp-cms-flag-concerns-over-seat-expansion-population-based-representation-14099395.html",
+    "domain": "Society",
+    "why": "After Parliament passed laws raising Lok Sabha and Assembly strength by 50% to bring in women's reservation, Goa's CM said moving from 40 to 60 seats is too much for a small state, and Assam's CM warned that regions which controlled population growth could lose political weight. Objections from within the ruling party show that redrawing India's electoral map will test federal trust well beyond the familiar North–South divide.",
+    "question": "Framing effects show that the same facts can feel fair or unfair depending on how they are presented. 'Every state gets 50% more seats' sounds even-handed, so how does the picture change if you reframe it as changes in each region's share of power, or in how many voters each MLA represents?"
+   }
+  ]
  }
 }
